@@ -1,0 +1,28 @@
+{
+  "name": "mybootstrap-project-v5",
+  "version": "1.0.0",
+  "description": "Learning bootstrap v5",
+  "keywords": [
+    "Bootstrap",
+    "bootstrap-v5",
+    "sass",
+    "learn-bootstrap",
+    "learn-sass"
+  ],
+  "license": "ISC",
+  "author": "henrygodwin650",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "bootstrap": "sass --watch SCSS:assets/css"
+  },
+  "devDependencies": {
+    "sass": "^1.93.2"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.1.0",
+    "autoprefixer": "^10.4.21",
+    "bootstrap": "^5.3.8",
+    "postcss-cli": "^11.0.1"
+  }
+}
